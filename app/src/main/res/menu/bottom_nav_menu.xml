@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/tonightFragment"
+        android:icon="@drawable/ic_theater_mask"
+        android:title="Tonight" />
+
+    <item
+        android:id="@+id/castFragment"
+        android:icon="@drawable/ic_people"
+        android:title="Cast" />
+
+    <item
+        android:id="@+id/seatsFragment"
+        android:icon="@drawable/ic_seat"
+        android:title="Seats" />
+
+    <item
+        android:id="@+id/fanWallFragment"
+        android:icon="@drawable/ic_applause"
+        android:title="Fan Wall" />
+
+</menu>

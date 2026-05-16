@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_dark">
+
+    <!-- Stats Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:background="@color/bg_dark2">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_stat_card"
+            android:layout_marginEnd="6dp"
+            android:padding="10dp">
+            <TextView
+                android:id="@+id/tv_total"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="72"
+                android:textColor="@color/text_primary"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/playfair" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Total"
+                android:textColor="@color/text_muted"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_stat_card"
+            android:layout_marginEnd="6dp"
+            android:padding="10dp">
+            <TextView
+                android:id="@+id/tv_available"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="--"
+                android:textColor="@color/seat_available"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/playfair" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Available"
+                android:textColor="@color/text_muted"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_stat_card"
+            android:padding="10dp">
+            <TextView
+                android:id="@+id/tv_booked"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="--"
+                android:textColor="@color/seat_booked"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/playfair" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Booked"
+                android:textColor="@color/text_muted"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Stage Label -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🎭  S T A G E  —  F A C I N G  T H I S  W A Y  🎭"
+        android:textColor="@color/gold"
+        android:textSize="10sp"
+        android:letterSpacing="0.1"
+        android:gravity="center"
+        android:background="@color/crimson_dark"
+        android:padding="8dp" />
+
+    <!-- Legend -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:gravity="center">
+
+        <View android:layout_width="14dp" android:layout_height="14dp"
+            android:background="@color/seat_vip" android:layout_marginEnd="4dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="VIP" android:textColor="@color/text_muted" android:textSize="10sp"
+            android:layout_marginEnd="10dp" />
+
+        <View android:layout_width="14dp" android:layout_height="14dp"
+            android:background="@color/seat_available" android:layout_marginEnd="4dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Available" android:textColor="@color/text_muted" android:textSize="10sp"
+            android:layout_marginEnd="10dp" />
+
+        <View android:layout_width="14dp" android:layout_height="14dp"
+            android:background="@color/seat_selected" android:layout_marginEnd="4dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Selected" android:textColor="@color/text_muted" android:textSize="10sp"
+            android:layout_marginEnd="10dp" />
+
+        <View android:layout_width="14dp" android:layout_height="14dp"
+            android:background="@color/seat_booked" android:layout_marginEnd="4dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Booked" android:textColor="@color/text_muted" android:textSize="10sp" />
+    </LinearLayout>
+
+    <!-- Seat Grid -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_seats"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"
+        android:clipToPadding="false" />
+
+    <!-- Book Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_book"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Select Seats to Reserve"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:enabled="false"
+        android:layout_margin="12dp"
+        app:backgroundTint="@color/crimson"
+        app:strokeColor="@color/gold"
+        app:strokeWidth="1dp"
+        app:cornerRadius="8dp" />
+
+</LinearLayout>

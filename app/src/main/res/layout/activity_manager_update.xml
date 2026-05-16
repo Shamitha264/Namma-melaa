@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✦ UPDATE TONIGHT'S PLAY"
+            android:textColor="@color/gold"
+            android:textSize="11sp"
+            android:letterSpacing="0.15"
+            android:fontFamily="@font/playfair"
+            android:paddingBottom="20dp" />
+
+        <!-- Play Title -->
+        <TextView style="@style/FieldLabel" android:text="Play Title *" />
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            app:boxStrokeColor="@color/gold_dim"
+            app:boxBackgroundColor="@color/bg_dark2">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_play_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:inputType="textCapSentences"
+                android:hint="e.g. Chandramukhi Rahasya" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Language -->
+        <TextView style="@style/FieldLabel" android:text="Language" />
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            app:boxStrokeColor="@color/gold_dim"
+            app:boxBackgroundColor="@color/bg_dark2">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_language"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:hint="e.g. Kannada" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Genre -->
+        <TextView style="@style/FieldLabel" android:text="Genre" />
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            app:boxStrokeColor="@color/gold_dim"
+            app:boxBackgroundColor="@color/bg_dark2">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_genre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:hint="e.g. Drama / Comedy / Historical" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Show Time -->
+        <TextView style="@style/FieldLabel" android:text="Show Time" />
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            app:boxStrokeColor="@color/gold_dim"
+            app:boxBackgroundColor="@color/bg_dark2">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_show_time"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:hint="e.g. 7:30 PM" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Duration -->
+        <TextView style="@style/FieldLabel" android:text="Duration" />
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            app:boxStrokeColor="@color/gold_dim"
+            app:boxBackgroundColor="@color/bg_dark2">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_duration"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:hint="e.g. 3 Hours 15 Min" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Acts -->
+        <TextView style="@style/FieldLabel" android:text="Number of Acts" />
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            app:boxStrokeColor="@color/gold_dim"
+            app:boxBackgroundColor="@color/bg_dark2">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_number_of_acts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:inputType="number"
+                android:hint="e.g. 4" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Venue -->
+        <TextView style="@style/FieldLabel" android:text="Venue" />
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            app:boxStrokeColor="@color/gold_dim"
+            app:boxBackgroundColor="@color/bg_dark2">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_venue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:hint="e.g. Gram Panchayat Maidan, Belagavi" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Poster URL -->
+        <TextView style="@style/FieldLabel" android:text="Poster Image URL (optional)" />
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:boxStrokeColor="@color/gold_dim"
+            app:boxBackgroundColor="@color/bg_dark2">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_poster_url"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:inputType="textUri"
+                android:hint="https://..." />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Save Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_save_play"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="✦  Save &amp; Publish Tonight's Play"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/crimson"
+            app:strokeColor="@color/gold"
+            app:strokeWidth="1dp"
+            app:cornerRadius="8dp" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma Mela</string>
+    <string name="tab_tonight">Tonight</string>
+    <string name="tab_cast">Cast</string>
+    <string name="tab_seats">Seats</string>
+    <string name="tab_fan_wall">Fan Wall</string>
+    <string name="btn_manager_update">⚙  Manager: Update Tonight\'s Play</string>
+    <string name="btn_reserve">Reserve Seats</string>
+    <string name="btn_confirm">Confirm Booking</string>
+    <string name="tonight_banner">🎭  DRAMA COMPANY PRESENTS  🎭</string>
+    <string name="stage_label">🎭  S T A G E  —  F A C I N G  T H I S  W A Y  🎭</string>
+    <string name="fan_wall_hint">Share your applause…</string>
+    <string name="name_hint">Your name…</string>
+    <string name="empty_fan_wall">No applause yet.\nBe the first to cheer the artists! 👏</string>
+</resources>

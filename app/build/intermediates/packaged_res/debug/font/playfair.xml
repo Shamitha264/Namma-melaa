@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    To use Playfair Display font, add this to your app/build.gradle dependencies:
+    No extra dependency needed — Google Fonts are available via the Downloadable Fonts API.
+
+    This file configures the font as a downloadable font from Google.
+-->
+<font-family xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:fontProviderAuthority="com.google.android.gms.fonts"
+    app:fontProviderPackage="com.google.android.gms"
+    app:fontProviderQuery="Playfair Display"
+    app:fontProviderCerts="@array/com_google_android_gms_fonts_certs">
+</font-family>

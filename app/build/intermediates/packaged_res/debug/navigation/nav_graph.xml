@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/tonightFragment">
+
+    <fragment
+        android:id="@+id/tonightFragment"
+        android:name="com.nammamela.ui.tonight.TonightFragment"
+        android:label="Tonight" />
+
+    <fragment
+        android:id="@+id/castFragment"
+        android:name="com.nammamela.ui.cast.CastFragment"
+        android:label="Cast" />
+
+    <fragment
+        android:id="@+id/seatsFragment"
+        android:name="com.nammamela.ui.seats.SeatsFragment"
+        android:label="Seats" />
+
+    <fragment
+        android:id="@+id/fanWallFragment"
+        android:name="com.nammamela.ui.fanwall.FanWallFragment"
+        android:label="Fan Wall" />
+
+</navigation>

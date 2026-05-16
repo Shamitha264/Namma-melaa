@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.NammaMela" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/crimson</item>
+        <item name="colorPrimaryVariant">@color/crimson_dark</item>
+        <item name="colorOnPrimary">@color/gold_light</item>
+        <item name="colorSecondary">@color/gold</item>
+        <item name="colorSecondaryVariant">@color/gold_dim</item>
+        <item name="colorOnSecondary">@color/bg_dark</item>
+        <item name="android:colorBackground">@color/bg_dark</item>
+        <item name="colorSurface">@color/bg_dark2</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/bg_dark2</item>
+        <item name="android:navigationBarColor">@color/bg_dark2</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_muted</item>
+        <item name="actionBarStyle">@style/TheatricalActionBar</item>
+    </style>
+
+    <style name="TheatricalActionBar" parent="Widget.AppCompat.ActionBar">
+        <item name="background">@color/bg_dark2</item>
+        <item name="titleTextStyle">@style/TheatricalActionBarTitle</item>
+    </style>
+
+    <style name="TheatricalActionBarTitle" parent="TextAppearance.AppCompat.Widget.ActionBar.Title">
+        <item name="android:textColor">@color/gold_light</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">@font/playfair</item>
+    </style>
+
+    <style name="TheatricalDialog" parent="Theme.MaterialComponents.DayNight.Dialog.Alert">
+        <item name="colorPrimary">@color/gold</item>
+        <item name="android:colorBackground">@color/bg_dark2</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="buttonBarPositiveButtonStyle">@style/GoldButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/OutlineButton</item>
+    </style>
+
+    <style name="GoldButton" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/gold</item>
+        <item name="android:textColor">@color/bg_dark</item>
+    </style>
+
+    <style name="OutlineButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/gold_dim</item>
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+
+    <style name="FieldLabel" parent="android:Widget.TextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/text_muted</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:layout_marginBottom">4dp</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+
+</resources>

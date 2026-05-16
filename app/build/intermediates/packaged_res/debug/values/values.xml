@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+    <string-array name="com_google_android_gms_fonts_certs_dev">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNU2FuIEZyYW5jaXNjbzETMBEGA1UEChMKR29vZ2xlIEluYzEXMBUGA1UECxMOQ2xvdWQgUGxhdGZvcm0xGjAYBgNVBAMTEW1ldGFkYXRhLmdvb2dsZTAeFw0xNjAxMjkwMjAzMTNaFw0yNjAxMjYwMjAzMTNaMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNU2FuIEZyYW5jaXNjbzETMBEGA1UEChMKR29vZ2xlIEluYzEXMBUGA1UECxMOQ2xvdWQgUGxhdGZvcm0xGjAYBgNVBAMTEW1ldGFkYXRhLmdvb2dsZTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAKE6evcBPCCG
+        </item>
+    </string-array>
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>
+            MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDAeFw0wODA4MjEyMzEzMzRaFw0zNjAxMDcyMzEzMzRaMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZA==
+        </item>
+    </string-array>
+    <color name="accent_blue">#7CB8FF</color>
+    <color name="accent_orange">#FF6B35</color>
+    <color name="amber">#A0522D</color>
+    <color name="bg_dark">#0E0500</color>
+    <color name="bg_dark2">#1A0C00</color>
+    <color name="bg_footer">#150900</color>
+    <color name="black">#000000</color>
+    <color name="crimson">#8B0000</color>
+    <color name="crimson_dark">#5C0000</color>
+    <color name="divider_gold">#2A1C08</color>
+    <color name="gold">#C9941A</color>
+    <color name="gold_dim">#4D3010</color>
+    <color name="gold_light">#F0C040</color>
+    <color name="nav_active">#F0C040</color>
+    <color name="nav_inactive">#6B4E30</color>
+    <color name="seat_available">#2E7D32</color>
+    <color name="seat_booked">#C62828</color>
+    <color name="seat_selected">#1565C0</color>
+    <color name="seat_vip">#8B5E00</color>
+    <color name="text_muted">#6B4E30</color>
+    <color name="text_primary">#F5E6C8</color>
+    <color name="text_secondary">#D4B896</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Namma Mela</string>
+    <string name="btn_confirm">Confirm Booking</string>
+    <string name="btn_manager_update">⚙  Manager: Update Tonight\'s Play</string>
+    <string name="btn_reserve">Reserve Seats</string>
+    <string name="empty_fan_wall">No applause yet.\nBe the first to cheer the artists! 👏</string>
+    <string name="fan_wall_hint">Share your applause…</string>
+    <string name="name_hint">Your name…</string>
+    <string name="stage_label">🎭  S T A G E  —  F A C I N G  T H I S  W A Y  🎭</string>
+    <string name="tab_cast">Cast</string>
+    <string name="tab_fan_wall">Fan Wall</string>
+    <string name="tab_seats">Seats</string>
+    <string name="tab_tonight">Tonight</string>
+    <string name="tonight_banner">🎭  DRAMA COMPANY PRESENTS  🎭</string>
+    <style name="FieldLabel" parent="android:Widget.TextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/text_muted</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:layout_marginBottom">4dp</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+    <style name="GoldButton" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/gold</item>
+        <item name="android:textColor">@color/bg_dark</item>
+    </style>
+    <style name="OutlineButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/gold_dim</item>
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+    <style name="TheatricalActionBar" parent="Widget.AppCompat.ActionBar">
+        <item name="background">@color/bg_dark2</item>
+        <item name="titleTextStyle">@style/TheatricalActionBarTitle</item>
+    </style>
+    <style name="TheatricalActionBarTitle" parent="TextAppearance.AppCompat.Widget.ActionBar.Title">
+        <item name="android:textColor">@color/gold_light</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">@font/playfair</item>
+    </style>
+    <style name="TheatricalDialog" parent="Theme.MaterialComponents.DayNight.Dialog.Alert">
+        <item name="colorPrimary">@color/gold</item>
+        <item name="android:colorBackground">@color/bg_dark2</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="buttonBarPositiveButtonStyle">@style/GoldButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/OutlineButton</item>
+    </style>
+    <style name="Theme.NammaMela" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/crimson</item>
+        <item name="colorPrimaryVariant">@color/crimson_dark</item>
+        <item name="colorOnPrimary">@color/gold_light</item>
+        <item name="colorSecondary">@color/gold</item>
+        <item name="colorSecondaryVariant">@color/gold_dim</item>
+        <item name="colorOnSecondary">@color/bg_dark</item>
+        <item name="android:colorBackground">@color/bg_dark</item>
+        <item name="colorSurface">@color/bg_dark2</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/bg_dark2</item>
+        <item name="android:navigationBarColor">@color/bg_dark2</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_muted</item>
+        <item name="actionBarStyle">@style/TheatricalActionBar</item>
+    </style>
+</resources>
